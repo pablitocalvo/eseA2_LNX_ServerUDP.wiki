@@ -6,3 +6,10 @@ Da un terminale :
 
 con un file manager o esplora cartelle cliccare su 
 
+        serverUDP.cbp (ha l'icona di codeBlocks )
+
+Fare l'esercizio dopo di che da un terminale (dalla dir eseA2_LNX_ServerUDP )
+
+
+
+
